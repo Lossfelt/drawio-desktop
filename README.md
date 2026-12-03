@@ -15,7 +15,10 @@ The fork currently adds the following ArchiMate 4 workflow improvements:
 - A relationship chooser when a Quick Connect arrow is dragged between two
   ArchiMate 4 elements. It offers only the relationships that the
   relationship tables in ArchiMate 4, Appendix B.5, permit, and marks derived
-  relationships as *utledet*. The choices are grouped by direction, so a
+  relationships as *utledet*. The tables are built from both the valid (B.2)
+  and the potential (B.3) derivation rules and do not tell them apart, so a
+  derived relationship is permitted by the language but only true in a model
+  where the chain of relationships behind it exists. The choices are grouped by direction, so a
   relationship can be found whichever element the arrow was dragged from.
   Choosing one from the reversed group (*snur pilen*) also reverses the edge,
   in the same undoable step. Undirected Association is offered only once. Access is
