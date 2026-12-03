@@ -23,11 +23,17 @@ The fork currently adds the following ArchiMate 4 workflow improvements:
   5.5.1). A Grouping, Plateau or Location can also aggregate a junction to
   show that the junction belongs to it; that aggregation does not change the
   junction's relationship type.
+- Common Domain elements (Role, Collaboration, Path, Service, Process,
+  Function, Event) appear only in the Common palette and use the Common
+  colour, as in the examples of the specification. The domain-coloured
+  variants from the upstream palette, such as Business Role, are example
+  specializations (ArchiMate 4, Table 14-2). They are in a separate palette,
+  *ArchiMate 4 / Specializations (Table 14-2)*, labelled with guillemets and
+  marked with `archiSpecialization` in the style.
 - An ArchiMate 4 Shape Picker containing the semantic ArchiMate elements,
-  without a duplicate of the source element or the Grouping element. Generic
-  Common elements are represented once, while the domain-specific variants
-  remain available. And and Or junctions are included, also when starting
-  from a junction.
+  without a duplicate of the source element or the Grouping element. Common
+  elements are offered once, in the Common colour. And and Or junctions are
+  included, also when starting from a junction.
 - Larger default And and Or junctions, both in the sidebar and when created
   from the Shape Picker.
 - Keyboard shortcuts for arranging a selection: Alt+Left/Right/Up/Down aligns
