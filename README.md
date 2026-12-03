@@ -14,8 +14,11 @@ The fork currently adds the following ArchiMate 4 workflow improvements:
 
 - A relationship chooser when a Quick Connect arrow is dragged between two
   ArchiMate 4 elements. It offers only the relationships that the
-  relationship tables in ArchiMate 4, Appendix B.5, permit from the source to
-  the target element, and marks derived relationships as *utledet*. Access is
+  relationship tables in ArchiMate 4, Appendix B.5, permit, and marks derived
+  relationships as *utledet*. The choices are grouped by direction, so a
+  relationship can be found whichever element the arrow was dragged from.
+  Choosing one from the reversed group (*snur pilen*) also reverses the edge,
+  in the same undoable step. Undirected Association is offered only once. Access is
   offered in three notations: unspecified, read or write, and read/write.
   Specializations and domain-coloured Common elements are checked as their
   Common element. Elements of unknown type get all relationships.
