@@ -14,6 +14,9 @@ Specification (C260). The source tables are published only as PNG images.
 - `diff.txt`: cells that differ from Archi's ArchiMate 3.2 `relationships.xml`,
   with each generic v4 Common element compared with its v3 Business variant.
   Regenerate with `python build.py <path to Archi relationships.xml>`.
+- `build.py` also writes
+  `drawio/src/main/webapp/js/diagramly/ArchiMate4RelationshipData.js`, which
+  the fork uses to check relationships.
 
 Junctions, Grouping/Plateau composition and relationships to relationships are
 in Table B-1, not in these tables.

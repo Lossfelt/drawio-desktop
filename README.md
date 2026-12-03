@@ -13,8 +13,12 @@ contribution or support.
 The fork currently adds the following ArchiMate 4 workflow improvements:
 
 - A relationship chooser when a Quick Connect arrow is dragged between two
-  ArchiMate 4 elements. It includes the standard relationship types, including
-  the three Access notations: unspecified, read or write, and read/write.
+  ArchiMate 4 elements. It offers only the relationships that the
+  relationship tables in ArchiMate 4, Appendix B.5, permit from the source to
+  the target element, and marks derived relationships as *utledet*. Access is
+  offered in three notations: unspecified, read or write, and read/write.
+  Specializations and domain-coloured Common elements are checked as their
+  Common element. Elements of unknown type get all relationships.
 - Junction-aware Quick Connect. The first relationship connected to an And or
   Or junction selects the relationship type. Later connections inherit that
   type, including connections made through the Shape Picker. Specialization
@@ -22,7 +26,9 @@ The fork currently adds the following ArchiMate 4 workflow improvements:
   can be connected when their relationship types agree (ArchiMate 4, section
   5.5.1). A Grouping, Plateau or Location can also aggregate a junction to
   show that the junction belongs to it; that aggregation does not change the
-  junction's relationship type.
+  junction's relationship type. A connection to a junction that already has a
+  type is rejected if that relationship is not permitted between the element
+  and an element on the other side of the junction (Appendix B.5).
 - Common Domain elements (Role, Collaboration, Path, Service, Process,
   Function, Event) appear only in the Common palette and use the Common
   colour, as in the examples of the specification. The domain-coloured
@@ -49,9 +55,13 @@ The fork currently adds the following ArchiMate 4 workflow improvements:
   spacing between edges and Ctrl+Shift+Space by equal distance between
   centers. Distribution runs horizontally for a row and vertically for a column.
 
-Relationship and target-element validity is not yet checked against the
-ArchiMate relationship matrix. That is a planned enhancement; users must
-currently choose a semantically valid relationship themselves.
+The relationship check applies when a relationship is created with Quick
+Connect or the Shape Picker. Existing diagrams, edges drawn from the
+Relationships palette and connections between two junctions are not checked.
+The Shape Picker is not filtered, since Association is permitted between any
+two elements. The matrix is transcribed in `doc/archimate4-b5/`, and
+`doc/archimate4-b5/build.py` generates
+`drawio/src/main/webapp/js/diagramly/ArchiMate4RelationshipData.js` from it.
 
 The implementation is primarily in
 `drawio/src/main/webapp/js/diagramly/ArchiMateQuickConnect.js` and
