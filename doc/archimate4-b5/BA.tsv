@@ -1,0 +1,43 @@
+FROM	Business Actor	Business Interface	Business Object	Product	Application Component	Application Interface	Data Object
+Collaboration	Oftv	Oftv	O	Oftv	Oftv	Oftv	O
+Event	Ofitv	Oftv	O	Ofrtv	Ofitv	Oftv	O
+Function	Ofitv	Oftv	O	Ofrtv	Ofitv	Oftv	O
+Grouping	Oafginrstv	Oafginrstv	Ognrs	Oafgnrstv	Oafginrstv	Oafginrstv	Ognrs
+Location	Oftv	Oftv	O	Oftv	Oftv	Oftv	O
+Path	ORftv	ORftv	O	Ofrtv	ORftv	ORftv	O
+Process	Ofitv	Oftv	O	Ofrtv	Ofitv	Oftv	O
+Role	IOftv	Oftv	O	Ofrtv	IOftv	Oftv	O
+Service	Ofirtv	IOftv	O	GOfrtv	Ofirtv	IOfrtv	O
+Assessment	On	On	On	On	On	On	On
+Driver	On	On	On	On	On	On	On
+Goal	Onr	Onr	Onr	Onr	Onr	Onr	Onr
+Meaning	On	On	On	On	On	On	On
+Outcome	Onr	Onr	Onr	Onr	Onr	Onr	Onr
+Principle	Onr	Onr	Onr	Onr	Onr	Onr	Onr
+Requirement	NOR	NOR	NOR	NOR	NOR	NOR	NOR
+Stakeholder	IOn	On	On	On	On	On	On
+Value	On	On	On	On	On	On	On
+Capability	Or	Or	Or	Or	Or	Or	Or
+Course of Action	Or	Or	Or	Or	Or	Or	Or
+Resource	OR	OR	OR	OR	OR	OR	OR
+Value Stream	Or	Or	Or	Or	Or	Or	Or
+Business Actor	GOSftv	Oftv	O	Oftv	Oftv	Oftv	O
+Business Interface	GOfirtv	GOSftv	O	Ofrtv	Ofirtv	ORftv	O
+Business Object	IOa	Oa	GOS	GOa	Oa	Oa	OR
+Product	Oftv	Oftv	O	GOSftv	Oftv	Oftv	O
+Application Component	Oftv	Oftv	O	Ofrtv	GOSftv	Oftv	O
+Application Interface	Ofirtv	Oftv	O	Ofrtv	GOfirtv	GOSftv	O
+Data Object	Oa	Oa	O	GOa	IOa	Oa	GOS
+Artifact	Oa	Oa	O	GOa	Oa	Oa	O
+Communication Network	Oftv	Oftv	O	Oftv	Oftv	Oftv	O
+Device	Oftv	Oftv	O	Ofrtv	Oftv	Oftv	O
+Distribution Network	Oftv	Oftv	O	Oftv	Oftv	Oftv	O
+Equipment	Oftv	Oftv	O	Ofrtv	Oftv	Oftv	O
+Facility	Oftv	Oftv	O	Oftv	Oftv	Oftv	O
+Material	Oa	Oa	O	GOa	Oa	Oa	O
+Node	Oftv	Oftv	O	Oftv	Oftv	Oftv	O
+System Software	Oftv	Oftv	O	Ofrtv	Oftv	Oftv	O
+Technology Interface	Ofitv	Oftv	O	Ofrtv	Ofitv	Oftv	O
+Deliverable	O	O	OS	O	O	O	OS
+Plateau	O	O	O	O	O	O	O
+Work Package	Oi	O	O	O	Oi	O	O

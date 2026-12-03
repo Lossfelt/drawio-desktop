@@ -1,0 +1,43 @@
+FROM	Assessment	Driver	Goal	Meaning	Outcome	Principle	Requirement	Stakeholder	Value
+Collaboration	O	O	O	O	O	O	O	O	O
+Event	O	O	O	O	O	O	O	O	O
+Function	O	O	O	O	O	O	O	O	O
+Grouping	Ogns	Ogns	Ogns	Ogns	Ognrs	Ognrs	Ognrs	Ogns	Ogns
+Location	O	O	O	O	O	O	O	O	O
+Path	O	O	O	O	O	O	O	O	O
+Process	O	O	O	O	O	O	O	O	O
+Role	O	O	O	O	O	O	O	O	O
+Service	O	O	O	O	O	O	O	O	O
+Assessment	GNOS	NO	NO	NO	NO	NO	NO	NO	NO
+Driver	NO	GNOS	NO	NO	NO	NO	NO	NO	NO
+Goal	NO	NO	GNOS	NO	NOR	NOr	NOr	NO	NO
+Meaning	NO	NO	NO	GNOS	NO	NO	NO	NO	NO
+Outcome	NO	NO	NO	NO	GNOS	NOR	NOR	NO	NO
+Principle	NO	NO	NO	NO	NO	GNOS	NOR	NO	NO
+Requirement	NO	NO	NO	NO	NO	NO	GNOS	NO	NO
+Stakeholder	NO	NO	NO	NO	NO	NO	NO	GNOS	NO
+Value	NO	NO	NO	NO	NO	NO	NO	NO	GNOS
+Capability	O	O	O	O	O	O	O	O	O
+Course of Action	O	O	O	O	O	O	O	O	O
+Resource	O	O	O	O	O	O	O	O	O
+Value Stream	O	O	O	O	O	O	O	O	O
+Business Actor	O	O	O	O	O	O	O	O	O
+Business Interface	O	O	O	O	O	O	O	O	O
+Business Object	O	O	O	O	O	O	O	O	O
+Product	O	O	O	O	O	O	O	O	O
+Application Component	O	O	O	O	O	O	O	O	O
+Application Interface	O	O	O	O	O	O	O	O	O
+Data Object	O	O	O	O	O	O	O	O	O
+Artifact	O	O	O	O	O	O	O	O	O
+Communication Network	O	O	O	O	O	O	O	O	O
+Device	O	O	O	O	O	O	O	O	O
+Distribution Network	O	O	O	O	O	O	O	O	O
+Equipment	O	O	O	O	O	O	O	O	O
+Facility	O	O	O	O	O	O	O	O	O
+Material	O	O	O	O	O	O	O	O	O
+Node	O	O	O	O	O	O	O	O	O
+System Software	O	O	O	O	O	O	O	O	O
+Technology Interface	O	O	O	O	O	O	O	O	O
+Deliverable	O	O	O	O	O	O	O	O	O
+Plateau	O	O	O	O	O	O	O	O	O
+Work Package	O	O	O	O	O	O	O	O	O

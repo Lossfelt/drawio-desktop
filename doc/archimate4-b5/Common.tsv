@@ -1,0 +1,43 @@
+FROM	Collaboration	Event	Function	Grouping	Location	Path	Process	Role	Service
+Collaboration	GOSftv	Oftv	Oftv	GOfrstv	GOftv	Oftv	Oftv	Oftv	OVft
+Event	Ofirtv	GOSftv	FOTv	GOfirstv	GOfirtv	Oftv	FOTv	IOftv	FOTv
+Function	Ofirtv	FOTv	FGOSTv	GOfirstv	GOfirtv	Oftv	FGOTv	IOftv	OVft
+Grouping	Oafginrstv	Oafgnrstv	Oafgnrstv	GOSafinrtv	GOafinrstv	Oafgnrstv	Oafgnrstv	Oafginrstv	Oafgnrstv
+Location	Oftv	Oftv	Oftv	GOfrstv	GOSftv	Oftv	Oftv	Oftv	Oftv
+Path	ORftv	Oftv	Oftv	GOfrstv	GOfrtv	GORSftv	Oftv	ORftv	OVft
+Process	Ofirtv	FOTv	FGOTv	GOfirstv	GOfirtv	Oftv	FGOSTv	IOftv	OVft
+Role	GIOfrtv	Oftv	Oftv	GOfirstv	GOfirtv	Oftv	Oftv	GIOSftv	OVft
+Service	Ofirtv	FOTv	ORftv	GOfirstv	GOfirtv	Oftv	ORftv	Ofirtv	FGOSTv
+Assessment	On	On	On	GOns	GOn	On	On	On	On
+Driver	On	On	On	GOns	GOn	On	On	On	On
+Goal	Onr	Onr	Onr	GOnrs	GOnr	Onr	Onr	Onr	Onr
+Meaning	On	On	On	GOns	GOn	On	On	On	On
+Outcome	Onr	Onr	Onr	GOnrs	GOnr	Onr	Onr	Onr	Onr
+Principle	Onr	Onr	Onr	GOnrs	GOnr	Onr	Onr	Onr	Onr
+Requirement	NOR	NOR	NOR	GNORs	GNOR	NOR	NOR	NOR	NOR
+Stakeholder	Oin	On	On	GOinrs	GOin	On	On	On	On
+Value	On	On	On	GOns	GOn	On	On	On	On
+Capability	Or	O	OR	GOfirstv	GOr	Or	OR	Or	OR
+Course of Action	Or	O	OR	GOfirstv	GOr	Or	OR	Or	OR
+Resource	OR	O	O	GOfrstv	GOR	OR	O	OR	O
+Value Stream	Or	O	OR	GOfirstv	GOr	Or	OR	Or	OR
+Business Actor	GOfitv	Oftv	Oftv	GOfirstv	GOfitv	Oftv	Oftv	Oftv	OVft
+Business Interface	Ofgirtv	Oftv	Oftv	GOfirstv	GOfirtv	Oftv	Oftv	GOfirtv	OVft
+Business Object	Oai	AO	AO	GOairs	GOai	Oa	AO	Oa	AO
+Product	Oftv	Oftv	Oftv	GOfrstv	GOftv	Oftv	Oftv	Oftv	Oftv
+Application Component	GOfrtv	Oftv	Oftv	GOfrstv	GOfrtv	Oftv	Oftv	Oftv	OVft
+Application Interface	Ofgirtv	Oftv	Oftv	GOfirstv	GOfirtv	Oftv	Oftv	GOfirtv	OVft
+Data Object	Oai	AO	AO	GOairs	GOai	Oa	AO	Oa	AO
+Artifact	Oai	AO	AO	GOairs	GOai	Oa	AO	Oa	AO
+Communication Network	Oftv	Oftv	Oftv	GOfrstv	GOftv	Oftv	Oftv	Oftv	OVft
+Device	GOfirtv	Oftv	Oftv	GOfirstv	GOfirtv	Oftv	Oftv	Oftv	OVft
+Distribution Network	Oftv	Oftv	Oftv	GOfrstv	GOftv	Oftv	Oftv	Oftv	OVft
+Equipment	GOfirtv	Oftv	Oftv	GOfirstv	GOfirtv	Oftv	Oftv	Oftv	OVft
+Facility	GOfitv	Oftv	Oftv	GOfirstv	GOfitv	Oftv	Oftv	Oftv	OVft
+Material	Oai	AO	AO	GOairs	GOai	Oa	AO	Oa	AO
+Node	GOfitv	Oftv	Oftv	GOfirstv	GOfitv	Oftv	Oftv	Oftv	OVft
+System Software	GOfirtv	Oftv	Oftv	GOfirstv	GOfirtv	Oftv	Oftv	Oftv	OVft
+Technology Interface	Ofgirtv	Oftv	Oftv	GOfirstv	GOfirtv	Oftv	Oftv	GOfitv	OVft
+Deliverable	O	AO	O	GOars	GO	O	O	O	O
+Plateau	O	OT	O	GOfrst	GO	O	O	O	O
+Work Package	Oi	FOT	O	GOfist	GOi	O	O	IO	O

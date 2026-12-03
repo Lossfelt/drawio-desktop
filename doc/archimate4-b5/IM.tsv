@@ -1,0 +1,43 @@
+FROM	Deliverable	Plateau	Work Package
+Collaboration	OR	GOR	OR
+Event	OR	GORT	FORT
+Function	OR	GOR	OR
+Grouping	Ognrs	Oafginrst	Oafgnrst
+Location	OR	GOR	OR
+Path	OR	GOR	OR
+Process	OR	GOR	OR
+Role	OR	GOR	OR
+Service	OR	GOR	OR
+Assessment	On	On	On
+Driver	On	On	On
+Goal	Onr	GOnr	Onr
+Meaning	On	On	On
+Outcome	Onr	GOnr	Onr
+Principle	Onr	Onr	Onr
+Requirement	NOR	GNOR	NOR
+Stakeholder	Onr	Oinr	Onr
+Value	On	On	On
+Capability	OR	GOR	OR
+Course of Action	OR	GOR	OR
+Resource	OR	GOR	OR
+Value Stream	OR	GOR	OR
+Business Actor	OR	GOR	OR
+Business Interface	OR	GOR	OR
+Business Object	OR	GOR	OR
+Product	OR	GOR	OR
+Application Component	OR	GOR	OR
+Application Interface	OR	GOR	OR
+Data Object	OR	GOR	OR
+Artifact	OR	GOR	OR
+Communication Network	OR	GOR	OR
+Device	OR	GOR	OR
+Distribution Network	OR	GOR	OR
+Equipment	OR	GOR	OR
+Facility	OR	GOR	OR
+Material	OR	GOR	OR
+Node	OR	GOR	OR
+System Software	OR	GOR	OR
+Technology Interface	OR	GOR	OR
+Deliverable	GOS	Oa	AOR
+Plateau	OR	GOSTf	Ofrt
+Work Package	O	Oft	FGOST
