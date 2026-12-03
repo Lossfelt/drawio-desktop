@@ -100,8 +100,19 @@ Build the private Windows fork:
 
 ```powershell
 npm run sync -- disableUpdate
+git checkout -- package.json
+$env:DRAWIO_UNSIGNED = "true"
 npm run build:archimate4-win
+git checkout -- package.json
 ```
+
+`npm run sync` writes the upstream version from `drawio/VERSION` into
+`package.json`, so restore the committed fork version (for example
+`31.4.6-archimate.9`) before building. The sync step still writes
+`src/main/disableUpdate.js`, which is what disables updates. The build is
+unsigned, and without `DRAWIO_UNSIGNED` it fails on the code signing step. The
+build also rewrites `package.json` without its `scripts`, so restore it again
+afterwards.
 
 The tested portable application is the complete directory
 `dist/archimate4-fork/win-unpacked/`. Start
