@@ -34,6 +34,10 @@ The fork currently adds the following ArchiMate 4 workflow improvements:
   elements, compact icons or both in all ArchiMate 4 element palettes. Junctions and relationships
   are always shown, search results are not filtered, and the choice is kept
   in local storage.
+- Hover previews of ArchiMate 4 elements, in the palettes and in the Shape
+  Picker, include a short description of what the element is and what it is
+  used for. The descriptions summarise the specification in our own words.
+  Relationships still show only their name.
 - An ArchiMate 4 Shape Picker containing the semantic ArchiMate elements,
   without a duplicate of the source element or the Grouping element. Common
   elements are offered once, in the Common colour. And and Or junctions are
@@ -50,7 +54,8 @@ ArchiMate relationship matrix. That is a planned enhancement; users must
 currently choose a semantically valid relationship themselves.
 
 The implementation is primarily in
-`drawio/src/main/webapp/js/diagramly/ArchiMateQuickConnect.js`, with related
+`drawio/src/main/webapp/js/diagramly/ArchiMateQuickConnect.js` and
+`drawio/src/main/webapp/js/diagramly/ArchiMateElementInfo.js`, with related
 ArchiMate shape definitions in
 `drawio/src/main/webapp/js/diagramly/sidebar/Sidebar-ArchiMate4.js`.
 
