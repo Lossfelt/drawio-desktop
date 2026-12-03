@@ -17,7 +17,8 @@ The fork currently adds the following ArchiMate 4 workflow improvements:
   the three Access notations: unspecified, read or write, and read/write.
 - Junction-aware Quick Connect. The first relationship connected to an And or
   Or junction selects the relationship type. Later connections inherit that
-  type, including connections made through the Shape Picker. Two junctions
+  type, including connections made through the Shape Picker. Specialization
+  is not offered for junctions (ArchiMate 4, Table B-1). Two junctions
   can be connected when their relationship types agree (ArchiMate 4, section
   5.5.1). A Grouping, Plateau or Location can also aggregate a junction to
   show that the junction belongs to it; that aggregation does not change the
