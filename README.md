@@ -30,6 +30,10 @@ The fork currently adds the following ArchiMate 4 workflow improvements:
   specializations (ArchiMate 4, Table 14-2). They are in a separate palette,
   *ArchiMate 4 / Specializations (Table 14-2)*, labelled with guillemets and
   marked with `archiSpecialization` in the style.
+- *View > ArchiMate 4 Shapes* (*Both*, *Boxed* or *Icons*) shows boxed
+  elements, compact icons or both in all ArchiMate 4 element palettes. Junctions and relationships
+  are always shown, search results are not filtered, and the choice is kept
+  in local storage.
 - An ArchiMate 4 Shape Picker containing the semantic ArchiMate elements,
   without a duplicate of the source element or the Grouping element. Common
   elements are offered once, in the Common colour. And and Or junctions are
